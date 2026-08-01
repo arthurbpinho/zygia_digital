@@ -1,0 +1,6 @@
+# Rascunho interno da Zygia Digital, versão zero.
+# Os valores publicados aqui são provisórios e não podem ser indexados.
+# Remover este bloqueio é decisão consciente de lançamento — ver README.md.
+
+User-agent: *
+Disallow: /

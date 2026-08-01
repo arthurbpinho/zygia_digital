@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Folha-circuito">
+  <title>Folha-circuito</title>
+  <!-- Contorno orgânico; nervuras em trilha de circuito, terminando em
+       ponto de solda. Usado como marcador de lista (via mask) e como
+       marca d'água. Cor baked em Verde Petróleo para uso standalone. -->
+  <g fill="none" stroke="#116B62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 2.2C18.2 6.4 20.8 12.4 12 21.8 3.2 12.4 5.8 6.4 12 2.2Z"/>
+    <path d="M12 4.4V20"/>
+    <path d="M12 8.2 15.9 12.1"/>
+    <path d="M12 8.2 8.1 12.1"/>
+    <path d="M12 13.1 15.3 16.4"/>
+    <path d="M12 13.1 8.7 16.4"/>
+  </g>
+  <g fill="#116B62">
+    <circle cx="15.9" cy="12.1" r="1"/>
+    <circle cx="8.1" cy="12.1" r="1"/>
+    <circle cx="15.3" cy="16.4" r="1"/>
+    <circle cx="8.7" cy="16.4" r="1"/>
+  </g>
+</svg>

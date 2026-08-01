@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 118 360 406" width="360" height="406"
+     role="img" aria-labelledby="arvore-titulo">
+  <title id="arvore-titulo">Árvore-sinapse: uma árvore cujos galhos mais altos passam a trilha de circuito e terminam em nós de conexão</title>
+  <!-- ======================================================================
+       Fonte de verdade do traçado do hero. Em index.html o mesmo desenho é
+       embutido inline, com cor por variável e animação de entrada — ao mexer
+       aqui, mexer lá também.
+
+       Terceira versão. As duas primeiras tinham metade dos ramos em segmento
+       reto e a copa lia como placa de circuito. Agora só quatro pontos do
+       desenho assumem canto em ângulo, e as seis folhas-circuito têm peso
+       suficiente para a leitura chegar primeiro em árvore.
+       ====================================================================== -->
+  <defs>
+    <linearGradient id="zg-ramo" gradientUnits="userSpaceOnUse" x1="0" y1="430" x2="0" y2="200">
+      <stop offset="0" stop-color="#1C4F45"/>
+      <stop offset="1" stop-color="#116B62"/>
+    </linearGradient>
+    <symbol id="folha" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2.2C18.2 6.4 20.8 12.4 12 21.8 3.2 12.4 5.8 6.4 12 2.2Z"/>
+        <path d="M12 4.4V20"/>
+        <path d="M12 8.2 15.9 12.1"/><path d="M12 8.2 8.1 12.1"/>
+        <path d="M12 13.1 15.3 16.4"/><path d="M12 13.1 8.7 16.4"/>
+      </g>
+      <g fill="currentColor">
+        <circle cx="15.9" cy="12.1" r="1"/><circle cx="8.1" cy="12.1" r="1"/>
+        <circle cx="15.3" cy="16.4" r="1"/><circle cx="8.7" cy="16.4" r="1"/>
+      </g>
+    </symbol>
+  </defs>
+
+  <g fill="none" stroke="#1C4F45" stroke-width="7" stroke-linecap="round">
+    <path d="M186 520C189 470 192 430 194 392 196 372 197 358 198 344"/>
+    <path d="M202 520C200 474 204 432 206 392 207 372 206 358 205 344"/>
+  </g>
+  <g fill="none" stroke="#1C4F45" stroke-width="1.2" stroke-linecap="round" opacity=".55">
+    <path d="M190 480 199 477"/>
+    <path d="M193 442 204 439"/>
+    <path d="M196 402 206 399"/>
+  </g>
+  <g fill="none" stroke="url(#zg-ramo)" stroke-width="4.5" stroke-linecap="round">
+    <path d="M191 402C168 378 138 356 104 318"/>
+    <path d="M206 408C232 384 262 362 298 322"/>
+    <path d="M195 366C188 344 178 324 166 300"/>
+    <path d="M206 372C214 350 224 330 238 306"/>
+    <path d="M200 344C201 320 200 298 199 274"/>
+  </g>
+  <g fill="none" stroke="url(#zg-ramo)" stroke-width="3" stroke-linecap="round" stroke-linejoin="miter">
+    <path d="M104 318C88 298 74 284 62 260"/>
+    <path d="M104 318C92 306 84 288 74 262"/>
+    <path d="M298 322C314 302 328 288 340 264"/>
+    <path d="M298 322 314 306 314 280 328 266"/>
+    <path d="M166 300C156 278 148 260 142 238"/>
+    <path d="M166 300C154 288 146 268 142 252"/>
+    <path d="M238 306C248 284 256 266 262 244"/>
+    <path d="M238 306C250 294 258 274 262 258"/>
+    <path d="M199 274C196 250 192 228 188 204"/>
+    <path d="M199 274 212 262 212 236 206 228"/>
+  </g>
+  <g fill="none" stroke="#116B62" stroke-width="2" stroke-linecap="round" stroke-linejoin="miter">
+    <path d="M62 260C54 242 48 226 44 210"/>
+    <path d="M74 262 86 250 86 228"/>
+    <path d="M142 238C136 220 130 200 126 172"/>
+    <path d="M142 252C132 240 128 206 134 186 136 176 137 170 138 166"/>
+    <path d="M188 204C186 186 190 168 190 150"/>
+    <path d="M206 228 206 196 216 186 216 158 202 144"/>
+    <path d="M262 244C262 224 262 196 262 176"/>
+    <path d="M262 258C272 246 276 210 274 170"/>
+    <path d="M340 264C346 246 352 234 356 224"/>
+    <path d="M328 266C320 256 316 244 316 234"/>
+  </g>
+  <g color="#1C4F45">
+    <use href="#folha" x="58" y="232" width="27" height="27" transform="rotate(-22 71 245)"/>
+    <use href="#folha" x="116" y="200" width="25" height="25" transform="rotate(13 128 212)"/>
+    <use href="#folha" x="166" y="236" width="27" height="27" transform="rotate(-9 179 249)"/>
+    <use href="#folha" x="206" y="196" width="24" height="24" transform="rotate(19 218 208)"/>
+    <use href="#folha" x="244" y="228" width="26" height="26" transform="rotate(-15 257 241)"/>
+    <use href="#folha" x="292" y="240" width="24" height="24" transform="rotate(23 304 252)"/>
+  </g>
+  <g stroke="#116B62" stroke-width="1.6" stroke-linecap="round" fill="#116B62">
+    <g><circle cx="44" cy="210" r="4"/><path fill="none" d="M44 210 37 203M44 210 38 217"/></g>
+    <g><circle cx="86" cy="228" r="4"/><path fill="none" d="M86 228 79 221M86 228 93 221"/></g>
+    <g><circle cx="126" cy="172" r="4"/><path fill="none" d="M126 172 119 167M126 172 121 180"/></g>
+    <g><circle cx="190" cy="150" r="4"/><path fill="none" d="M190 150 183 145M190 150 185 158"/></g>
+    <g><circle cx="274" cy="170" r="4"/><path fill="none" d="M274 170 281 165M274 170 279 178"/></g>
+    <g><circle cx="356" cy="224" r="4"/><path fill="none" d="M356 224 363 217M356 224 363 230"/></g>
+    <g><circle cx="316" cy="234" r="4"/><path fill="none" d="M316 234 309 227M316 234 323 227"/></g>
+  </g>
+  <g stroke="#45EC85" stroke-width="1.7" stroke-linecap="round" fill="#45EC85">
+    <g><circle cx="138" cy="166" r="4.2"/><path fill="none" d="M138 166 145 161M138 166 143 174"/></g>
+    <g><circle cx="202" cy="144" r="4.2"/><path fill="none" d="M202 144 209 139M202 144 207 152"/></g>
+    <g><circle cx="262" cy="176" r="4.2"/><path fill="none" d="M262 176 255 171M262 176 257 184"/></g>
+  </g>
+</svg>

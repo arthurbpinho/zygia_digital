@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260"
+     preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false">
+  <!-- ======================================================================
+       Sistema de raízes do rodapé (brief 3.3). Espelha o hero: perto do
+       tronco o traço é orgânico; nas extremidades finas as raízes viram
+       dendritos ramificados com pequenos nós terminais.
+       Ornamental — sem <title>, aria-hidden.
+       ====================================================================== -->
+  <defs>
+    <linearGradient id="zg-raiz" gradientUnits="userSpaceOnUse" x1="0" y1="60" x2="0" y2="230">
+      <stop offset="0" stop-color="#1C4F45"/>
+      <stop offset="1" stop-color="#116B62"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Tronco descendo -->
+  <g fill="none" stroke="#1C4F45" stroke-width="4.4" stroke-linecap="round">
+    <path d="M588 0C590 26 592 48 596 74"/>
+    <path d="M612 0C610 26 608 48 604 74"/>
+  </g>
+  <g fill="none" stroke="#1C4F45" stroke-width="1.1" stroke-linecap="round" opacity=".7">
+    <path d="M592 30 610 27"/>
+    <path d="M594 56 606 54"/>
+  </g>
+
+  <!-- Raízes primárias, orgânicas -->
+  <g fill="none" stroke="url(#zg-raiz)" stroke-width="3.2" stroke-linecap="round">
+    <path d="M598 74C574 96 540 112 496 126"/>
+    <path d="M602 74C628 96 662 112 706 126"/>
+    <path d="M600 76C596 106 594 132 592 160"/>
+    <path d="M598 74C566 88 528 96 480 100"/>
+    <path d="M602 74C636 88 674 96 722 100"/>
+  </g>
+
+  <!-- Raízes secundárias: primeiros cantos em ângulo -->
+  <g fill="none" stroke="url(#zg-raiz)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="miter">
+    <path d="M496 126C452 140 418 152 380 172"/>
+    <path d="M496 126 470 140 424 140 400 154"/>
+    <path d="M706 126C750 140 784 152 822 172"/>
+    <path d="M706 126 732 140 778 140 802 154"/>
+    <path d="M592 160C588 184 582 202 574 224"/>
+    <path d="M592 160 606 174 606 200 618 214"/>
+    <path d="M480 100C440 106 404 112 366 124"/>
+    <path d="M722 100C762 106 798 112 836 124"/>
+  </g>
+
+  <!-- Dendritos: extremidades finas -->
+  <g fill="none" stroke="#116B62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="miter">
+    <path d="M380 172C352 188 330 200 306 216"/>
+    <path d="M380 172 358 184 358 206"/>
+    <path d="M400 154 380 168 348 168 330 180"/>
+    <path d="M366 124C330 132 300 138 268 148"/>
+    <path d="M366 124 340 138 306 138"/>
+    <path d="M268 148C232 156 200 160 164 166"/>
+    <path d="M164 166C130 172 100 176 66 182"/>
+    <path d="M822 172C850 188 872 200 896 216"/>
+    <path d="M822 172 844 184 844 206"/>
+    <path d="M802 154 822 168 854 168 872 180"/>
+    <path d="M836 124C872 132 902 138 934 148"/>
+    <path d="M836 124 862 138 896 138"/>
+    <path d="M934 148C970 156 1002 160 1038 166"/>
+    <path d="M1038 166C1072 172 1102 176 1136 182"/>
+    <path d="M574 224C560 238 548 246 534 254"/>
+    <path d="M618 214 632 228 632 246"/>
+  </g>
+
+  <!-- Nós terminais -->
+  <g fill="#116B62" stroke="#116B62" stroke-width="1.1" stroke-linecap="round">
+    <g><circle cx="306" cy="216" r="2.6"/><path fill="none" d="M306 216 300 222M306 216 312 222"/></g>
+    <g><circle cx="358" cy="206" r="2.6"/><path fill="none" d="M358 206 352 212M358 206 364 212"/></g>
+    <g><circle cx="330" cy="180" r="2.6"/><path fill="none" d="M330 180 324 186M330 180 326 173"/></g>
+    <g><circle cx="306" cy="138" r="2.6"/><path fill="none" d="M306 138 300 144M306 138 300 132"/></g>
+    <g><circle cx="66"  cy="182" r="2.6"/><path fill="none" d="M66 182 60 188M66 182 60 176"/></g>
+    <g><circle cx="896" cy="216" r="2.6"/><path fill="none" d="M896 216 902 222M896 216 890 222"/></g>
+    <g><circle cx="844" cy="206" r="2.6"/><path fill="none" d="M844 206 850 212M844 206 838 212"/></g>
+    <g><circle cx="872" cy="180" r="2.6"/><path fill="none" d="M872 180 878 186M872 180 876 173"/></g>
+    <g><circle cx="896" cy="138" r="2.6"/><path fill="none" d="M896 138 902 144M896 138 902 132"/></g>
+    <g><circle cx="1136" cy="182" r="2.6"/><path fill="none" d="M1136 182 1142 188M1136 182 1142 176"/></g>
+    <g><circle cx="534" cy="254" r="2.6"/><path fill="none" d="M534 254 528 259M534 254 540 259"/></g>
+  </g>
+
+  <!-- Um único nó em Verde Seiva: o rodapé não compete com o hero -->
+  <g fill="#45EC85" stroke="#45EC85" stroke-width="1.2" stroke-linecap="round">
+    <circle cx="632" cy="246" r="2.8"/>
+    <path fill="none" d="M632 246 626 252M632 246 638 252"/>
+  </g>
+</svg>

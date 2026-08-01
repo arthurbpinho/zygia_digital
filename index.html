@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="sem-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+
+<title>Zygia Digital — gestão e marketing para quem tem profundidade a oferecer</title>
+<meta name="description" content="Escola e estúdio de posicionamento digital para profissionais de psicologia. Grupo de estudo, laboratório de prática e braço de serviço. Rascunho interno, versão zero.">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zygia Digital">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Zygia Digital — gestão e marketing para quem tem profundidade a oferecer">
+<meta property="og:description" content="Há um gargalo de gestão na psicologia brasileira. Escola, laboratório de prática e braço de serviço. Rascunho interno, versão zero.">
+<meta name="twitter:card" content="summary">
+<!-- [pendência: og:image 1200x630 — o formato exige arquivo raster, e a
+     regra do projeto é não usar PNG; gerar a partir da árvore-sinapse] -->
+
+<link rel="icon" href="assets/svg/favicon.svg" type="image/svg+xml">
+
+<!-- Fontes por CDN nesta versão. Para auto-hospedar depois: baixar os .woff2
+     de Poppins, Inter e IBM Plex Mono para assets/fonts/, declarar @font-face
+     em tokens.css e remover este bloco junto com os preconnect. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Nunito:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+
+<script>document.documentElement.classList.remove('sem-js');</script>
+</head>
+<body>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="topo">
+
+  <!-- ================= faixa de rascunho (5.0) ================= -->
+  <div class="faixa-rascunho">
+    <div class="faixa-rascunho__interno">
+      <p><strong>Rascunho interno</strong> — Versão zero, não publicada. Valores, escopos e limites são provisórios e mudam depois da primeira reunião.</p>
+      <button type="button" class="faixa-rascunho__dispensar" aria-label="Dispensar o aviso de rascunho nesta sessão">Dispensar</button>
+    </div>
+  </div>
+
+  <!-- ================= cabeçalho (5.1) ================= -->
+  <header class="cabecalho">
+    <div class="cabecalho__interno">
+      <a class="marca" href="index.html">
+        <svg class="marca__glifo" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+            <path d="M12 21.5V12.4"/><path d="M12 12.4 5.9 6.3"/><path d="M12 12.4 18.1 6.3"/>
+            <circle cx="18.1" cy="6.3" r="2.4"/>
+          </g>
+          <circle cx="5.9" cy="6.3" r="2.6" fill="currentColor"/>
+        </svg>
+        <span class="marca__nome">Zygia <span>Digital</span></span>
+      </a>
+
+      <button type="button" class="menu-botao" aria-controls="nav-principal">Menu</button>
+
+      <nav class="nav-principal" id="nav-principal" aria-label="Navegação principal">
+        <ul>
+        <li><a href="manifesto.html">Manifesto</a></li>
+        <li><a href="planos.html">Planos</a></li>
+        <li><a href="referencial.html">Referencial</a></li>
+        <li><a href="conformidade.html">Conformidade</a></li>
+        <li><a href="trabalhos.html">Trabalhos</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= galho (3.1) =================
+       Vive dentro do bloco fixo do topo para que, no mobile, a barra de
+       progresso fique de fato no topo. No desktop a calha vertical é
+       position:fixed e ignora este contêiner. -->
+  <nav class="galho" data-galho aria-label="Navegação por seções desta página">
+    <div class="galho__rail">
+      <svg class="galho__svg" viewBox="0 0 40 1000" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <!-- Ramo e circuito no mesmo traço contínuo: curva orgânica entre
+             seções, com dois cantos em ângulo, como trilha de placa. -->
+        <path class="galho__traco" pathLength="1" d="M20 0C20 60 14 100 14 150 14 200 26 230 26 280L26 320L18 328L18 420C18 470 24 500 24 560 24 610 14 640 14 700L14 740L22 748L22 830C22 880 18 910 18 1000"/>
+      </svg>
+      <div class="galho__nos"></div>
+    </div>
+    <div class="galho__barra">
+      <div class="galho__barra-trilha"></div>
+      <div class="galho__barra-nos"></div>
+    </div>
+  </nav>
+</div>
+
+<main id="conteudo">
+
+<!-- ==========================================================================
+     01 HERO (5.2)
+     ========================================================================== -->
+<section class="secao secao--hero" id="hero" data-secao="A tese" data-num="01">
+  <div class="wrap hero">
+    <div class="hero__texto">
+      <p class="rotulo">Escola e estúdio de posicionamento digital para profissionais de psicologia</p>
+      <h1>Há um gargalo de gestão na psicologia brasileira.</h1>
+      <p class="lead">A formação clínica prepara para atender. Não para precificar, posicionar, medir ou decidir onde investir tempo. O vácuo é ocupado por quem tem menos a oferecer clinicamente.</p>
+      <p class="tese hero__tese">Gestão e marketing para quem tem profundidade a oferecer.</p>
+      <p class="hero__acao">
+        <a class="botao" href="#entrada">
+          <svg class="botao__y" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <path d="M12 21.5V12.4"/><path d="M12 12.4 5.9 6.3"/><path d="M12 12.4 18.1 6.3"/>
+            </g>
+          </svg>
+          Entre no grupo de estudo
+        </a>
+        <span class="hero__acao-nota">Aula aberta gratuita, uma por mês</span>
+      </p>
+    </div>
+
+    <!-- ===== árvore-sinapse (3.2) — ornamental =====
+         Traçado idêntico a assets/svg/arvore-sinapse.svg, que é a fonte de
+         verdade do desenho. Aqui é inline para receber cor por variável e
+         a animação de entrada. -->
+    <div class="hero__arvore">
+      <svg class="arvore" viewBox="20 118 360 406" aria-hidden="true" focusable="false">
+        <defs>
+          <!-- transição Folha Profunda → Petróleo ao subir; cor definida em
+               pages.css para que os tokens sejam a única fonte de cor -->
+          <linearGradient id="arv-ramo" gradientUnits="userSpaceOnUse" x1="0" y1="430" x2="0" y2="200">
+            <stop class="arv-stop-baixo" offset="0"/>
+            <stop class="arv-stop-alto" offset="1"/>
+          </linearGradient>
+          <symbol id="arv-folha" viewBox="0 0 24 24">
+            <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2.2C18.2 6.4 20.8 12.4 12 21.8 3.2 12.4 5.8 6.4 12 2.2Z"/>
+              <path d="M12 4.4V20"/>
+              <path d="M12 8.2 15.9 12.1"/><path d="M12 8.2 8.1 12.1"/>
+              <path d="M12 13.1 15.3 16.4"/><path d="M12 13.1 8.7 16.4"/>
+            </g>
+            <g fill="currentColor">
+              <circle cx="15.9" cy="12.1" r="1"/><circle cx="8.1" cy="12.1" r="1"/>
+              <circle cx="15.3" cy="16.4" r="1"/><circle cx="8.7" cy="16.4" r="1"/>
+            </g>
+          </symbol>
+        </defs>
+
+        <!-- tronco: duas linhas quase encostadas, com marcas de casca no vão -->
+        <g class="arv-tronco">
+          <path pathLength="1" d="M186 520C189 470 192 430 194 392 196 372 197 358 198 344"/>
+          <path pathLength="1" d="M202 520C200 474 204 432 206 392 207 372 206 358 205 344"/>
+        </g>
+        <g class="arv-casca">
+          <path pathLength="1" d="M190 480 199 477"/>
+          <path pathLength="1" d="M193 442 204 439"/>
+          <path pathLength="1" d="M196 402 206 399"/>
+        </g>
+
+        <!-- ramos primários, orgânicos, saindo em alturas diferentes do tronco -->
+        <g class="arv-r1">
+          <path pathLength="1" d="M191 402C168 378 138 356 104 318"/>
+          <path pathLength="1" d="M206 408C232 384 262 362 298 322"/>
+          <path pathLength="1" d="M195 366C188 344 178 324 166 300"/>
+          <path pathLength="1" d="M206 372C214 350 224 330 238 306"/>
+          <path pathLength="1" d="M200 344C201 320 200 298 199 274"/>
+        </g>
+
+        <!-- terço médio: os ramos afinam; um único canto em ângulo à direita
+             e outro no centro, em vez da metade dos ramos como antes -->
+        <g class="arv-r2">
+          <path pathLength="1" d="M104 318C88 298 74 284 62 260"/>
+          <path pathLength="1" d="M104 318C92 306 84 288 74 262"/>
+          <path pathLength="1" d="M298 322C314 302 328 288 340 264"/>
+          <path pathLength="1" d="M298 322 314 306 314 280 328 266"/>
+          <path pathLength="1" d="M166 300C156 278 148 260 142 238"/>
+          <path pathLength="1" d="M166 300C154 288 146 268 142 252"/>
+          <path pathLength="1" d="M238 306C248 284 256 266 262 244"/>
+          <path pathLength="1" d="M238 306C250 294 258 274 262 258"/>
+          <path pathLength="1" d="M199 274C196 250 192 228 188 204"/>
+          <path pathLength="1" d="M199 274 212 262 212 236 206 228"/>
+        </g>
+
+        <!-- terço superior: dois pontos em que o galho assume trilha de placa -->
+        <g class="arv-r3">
+          <path pathLength="1" d="M62 260C54 242 48 226 44 210"/>
+          <path pathLength="1" d="M74 262 86 250 86 228"/>
+          <path pathLength="1" d="M142 238C136 220 130 200 126 172"/>
+          <path pathLength="1" d="M142 252C132 240 128 206 134 186 136 176 137 170 138 166"/>
+          <path pathLength="1" d="M188 204C186 186 190 168 190 150"/>
+          <path pathLength="1" d="M206 228 206 196 216 186 216 158 202 144"/>
+          <path pathLength="1" d="M262 244C262 224 262 196 262 176"/>
+          <path pathLength="1" d="M262 258C272 246 276 210 274 170"/>
+          <path pathLength="1" d="M340 264C346 246 352 234 356 224"/>
+          <path pathLength="1" d="M328 266C320 256 316 244 316 234"/>
+        </g>
+
+        <!-- seis folhas-circuito, com peso suficiente para a copa ler como copa
+             antes de ler como circuito -->
+        <g class="arv-folhas">
+          <use href="#arv-folha" x="58" y="232" width="27" height="27" transform="rotate(-22 71 245)"/>
+          <use href="#arv-folha" x="116" y="200" width="25" height="25" transform="rotate(13 128 212)"/>
+          <use href="#arv-folha" x="166" y="236" width="27" height="27" transform="rotate(-9 179 249)"/>
+          <use href="#arv-folha" x="206" y="196" width="24" height="24" transform="rotate(19 218 208)"/>
+          <use href="#arv-folha" x="244" y="228" width="26" height="26" transform="rotate(-15 257 241)"/>
+          <use href="#arv-folha" x="292" y="240" width="24" height="24" transform="rotate(23 304 252)"/>
+        </g>
+
+        <!-- nós de conexão nas pontas: duas hastes curtas, não três -->
+        <g class="arv-term">
+          <g><circle cx="44" cy="210" r="4"/><path d="M44 210 37 203M44 210 38 217"/></g>
+          <g><circle cx="86" cy="228" r="4"/><path d="M86 228 79 221M86 228 93 221"/></g>
+          <g><circle cx="126" cy="172" r="4"/><path d="M126 172 119 167M126 172 121 180"/></g>
+          <g><circle cx="190" cy="150" r="4"/><path d="M190 150 183 145M190 150 185 158"/></g>
+          <g><circle cx="274" cy="170" r="4"/><path d="M274 170 281 165M274 170 279 178"/></g>
+          <g><circle cx="356" cy="224" r="4"/><path d="M356 224 363 217M356 224 363 230"/></g>
+          <g><circle cx="316" cy="234" r="4"/><path d="M316 234 309 227M316 234 323 227"/></g>
+        </g>
+
+        <!-- três nós em Verde Seiva, um por fenda sináptica -->
+        <g class="arv-term arv-term--seiva">
+          <g class="arv-pulso"><circle cx="138" cy="166" r="4.2"/><path d="M138 166 145 161M138 166 143 174"/></g>
+          <g><circle cx="202" cy="144" r="4.2"/><path d="M202 144 209 139M202 144 207 152"/></g>
+          <g class="arv-pulso arv-pulso--2"><circle cx="262" cy="176" r="4.2"/><path d="M262 176 255 171M262 176 257 184"/></g>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     O que a Zygia é, em três frentes.
+     Acréscimo em relação ao brief: sem este bloco a home só apresenta a tese,
+     e quem bate o olho não descobre o que a Zygia faz. Os três nomes vêm da
+     própria definição da Fase 2 — escola, laboratório de prática e braço de
+     serviço — e cada frente já existe nos degraus da escada.
+     ========================================================================== -->
+<div class="frentes">
+  <div class="wrap">
+    <div class="frentes__grade">
+      <div class="frente">
+        <span class="frente__regua" aria-hidden="true"></span>
+        <p class="frente__nome">Escola</p>
+        <p class="frente__linha">Grupo de estudo semanal sobre um texto de gestão, com ponte explícita para a psicologia.</p>
+      </div>
+      <div class="frente">
+        <span class="frente__regua" aria-hidden="true"></span>
+        <p class="frente__nome">Laboratório de prática</p>
+        <p class="frente__linha">Workshop quinzenal de mão na massa: site, conteúdo, escrita para redes e uso aplicado de IA.</p>
+      </div>
+      <div class="frente">
+        <span class="frente__regua" aria-hidden="true"></span>
+        <p class="frente__nome">Braço de serviço</p>
+        <p class="frente__linha">Produção de conteúdo, site em domínio próprio e mentoria individual, para quem delega.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==========================================================================
+     02 O PROBLEMA (5.3)
+     ========================================================================== -->
+<section class="secao" id="problema" data-secao="O problema" data-num="02">
+  <div class="wrap">
+    <div class="secao__cabeca">
+      <div>
+        <p class="secao__eyebrow"><span class="rotulo">O problema</span></p>
+        <h2>Por que gestão não chega a quem mais tem repertório</h2>
+      </div>
+      <p class="lead">A formação clínica prepara para atender. Precificar, posicionar, medir e decidir onde investir ficam de fora — e são o que sustenta uma clínica no quinto ano.</p>
+    </div>
+
+    <div class="grade grade-3" data-revela>
+      <div class="coluna-problema">
+        <h3>A formação não forma para isso.</h3>
+        <p>Graduação e formação em abordagem preparam para o atendimento. Precificação, posicionamento, medição e decisão de investimento ficam de fora.</p>
+      </div>
+      <div class="coluna-problema">
+        <h3>O vácuo é ocupado por quem tem menos a oferecer.</h3>
+        <p>Quem domina a linguagem do algoritmo ocupa o espaço. Quem tem repertório teórico fica invisível.</p>
+      </div>
+      <div class="coluna-problema">
+        <h3>A resposta disponível é ruim nas duas pontas.</h3>
+        <p>De um lado, cursos de marketing genéricos que ignoram a ética profissional. De outro, uma cultura que trata gestão como contaminação mercantil da clínica.</p>
+      </div>
+    </div>
+
+    <blockquote class="citacao secao__fecho">
+      <p>A Zygia recusa a premissa de que o problema do psicólogo é não saber vender. O problema é não ter um lugar sério para pensar a dimensão pública, econômica e institucional do próprio trabalho.</p>
+      <cite><a class="link-seta" href="manifesto.html">Ler o manifesto</a></cite>
+    </blockquote>
+  </div>
+</section>
+
+<section class="secao secao--papel secao--claro-topo" id="metodo" data-secao="O método" data-num="03">
+  <div class="wrap">
+    <div class="secao__cabeca">
+      <div>
+        <p class="secao__eyebrow"><span class="rotulo">Como lemos</span></p>
+        <h2>Três movimentos</h2>
+      </div>
+      <p class="lead">Cada encontro parte de um texto de gestão ou marketing e faz três movimentos. É o que separa a Zygia de um curso de marketing e de um clube de leitura.</p>
+    </div>
+
+    <ol class="grade grade-3" data-revela>
+      <li class="movimento">
+        <span class="movimento__num">01</span>
+        <h3>Exposição fiel.</h3>
+        <p>O que o autor está de fato dizendo, no contexto em que disse, com o problema que estava tentando resolver.</p>
+      </li>
+      <li class="movimento">
+        <span class="movimento__num">02</span>
+        <h3>Ponte psicológica.</h3>
+        <p>Onde esse conceito toca a experiência do clínico. Não é analogia decorativa: é procurar o mesmo fenômeno descrito por dois vocabulários.</p>
+      </li>
+      <li class="movimento">
+        <span class="movimento__num">03</span>
+        <h3>Tradução operacional.</h3>
+        <p>O que muda na segunda-feira. Uma decisão concreta, não uma inspiração.</p>
+      </li>
+    </ol>
+
+    <p class="txt-small txt-2 secao__nota-fim"><em>Sem o terceiro movimento, vira clube de leitura. Sem o segundo, vira curso de marketing genérico.</em></p>
+  </div>
+</section>
+
+<section class="secao secao--papel secao--claro-meio" id="escada" data-secao="A escada" data-num="04">
+  <div class="wrap">
+    <div class="secao__cabeca">
+      <div>
+        <p class="secao__eyebrow"><span class="rotulo">Os quatro degraus</span></p>
+        <h2>A escada</h2>
+      </div>
+      <p class="lead">Cada degrau contém o anterior. O nome usa a metáfora da árvore, e o descritor funcional vem sempre ao lado — ninguém deve precisar decifrar metáfora antes de entender o que está comprando.</p>
+    </div>
+
+    <p class="nota"><strong>Valores provisórios.</strong> Hipótese de trabalho, ainda não testada. Podem subir, podem cair, e a estrutura de degraus pode mudar.</p>
+
+    <div class="escada-resumo" data-revela>
+        <article class="plano">
+<svg class="plano__no" viewBox="0 0 56 56" aria-hidden="true" focusable="false">
+            <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+              <path d="M28 22C25.6 28 23.8 33 22.4 40"/>
+              <path d="M28 22C28.2 29 28.2 34.6 28 42"/>
+              <path d="M28 22C30.6 27.6 32.6 32.4 34.4 38.4"/>
+            </g>
+            <circle cx="28" cy="19.6" r="4.1" fill="currentColor"/>
+          </svg>
+          <div>
+            <h3 class="plano__nome">Raiz</h3>
+            <p class="plano__descritor">Aprendizado e comunidade</p>
+          </div>
+          <p class="plano__precos">
+            <span class="plano__preco">R$ 50 / mês</span>
+            <span class="plano__preco-ano">ou R$ 500 / ano</span>
+          </p>
+          <p class="plano__para">Repertório e interlocução, antes de executar.</p>
+          <p class="plano__limite">Máximo da turma: ilimitado</p>
+          <a class="plano__link" href="planos.html#raiz">O que inclui</a>
+        </article>
+
+        <article class="plano">
+<svg class="plano__no" viewBox="0 0 56 56" aria-hidden="true" focusable="false">
+            <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <path d="M22.6 28C18.4 27.4 15 24.6 11.6 19.8"/>
+              <path d="M33.4 28C37.6 27.4 41 24.6 44.4 19.8"/>
+              <path d="M28 33.6V44"/>
+            </g>
+            <circle cx="28" cy="28" r="5.9" fill="currentColor"/>
+          </svg>
+          <div>
+            <h3 class="plano__nome">Tronco</h3>
+            <p class="plano__descritor">Aprendizado e prática</p>
+          </div>
+          <p class="plano__precos">
+            <span class="plano__preco">R$ 160 / mês</span>
+            <span class="plano__preco-ano">ou R$ 1.500 / ano</span>
+          </p>
+          <p class="plano__para">Aprender fazendo, com o próprio material na mesa.</p>
+          <p class="plano__limite">Máximo da turma: 50 participantes</p>
+          <a class="plano__link" href="planos.html#tronco">O que inclui</a>
+        </article>
+
+        <article class="plano">
+<svg class="plano__no" viewBox="0 0 56 56" aria-hidden="true" focusable="false">
+            <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <path d="M28 30C24 26.6 20 24 14.4 21.6"/>
+              <path d="M28 30C25.6 24.6 23.8 20.4 21.6 14.2"/>
+              <path d="M28 30C28.2 23.6 28.2 18 28 11.4"/>
+              <path d="M28 30C30.6 24.6 32.6 20.6 35.2 15"/>
+              <path d="M28 30C32.2 27 36 24.6 41.6 22.4"/>
+              <path d="M28 34V44"/>
+            </g>
+            <g fill="currentColor">
+              <circle cx="13.4" cy="21.2" r="2.3"/>
+              <circle cx="21.2" cy="13.2" r="2.3"/>
+              <circle cx="28" cy="10.4" r="2.3" class="seiva"/>
+              <circle cx="35.6" cy="14" r="2.3"/>
+              <circle cx="42.6" cy="22" r="2.3"/>
+              <circle cx="28" cy="30" r="4.7"/>
+            </g>
+          </svg>
+          <div>
+            <h3 class="plano__nome">Copa</h3>
+            <p class="plano__descritor">Aprendizado, prática e serviço</p>
+          </div>
+          <p class="plano__precos">
+            <span class="plano__preco">R$ 500 / mês</span>
+            <span class="plano__preco-ano">ou R$ 5.000 / ano</span>
+          </p>
+          <p class="plano__para">Aprender, executar parte e delegar o resto.</p>
+          <p class="plano__limite">Máximo da turma: 15 participantes</p>
+          <a class="plano__link" href="planos.html#copa">O que inclui</a>
+        </article>
+
+        <article class="plano">
+<svg class="plano__no" viewBox="0 0 56 56" aria-hidden="true" focusable="false">
+            <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="2.4 3.6">
+              <path d="M28 20V6.4"/>
+              <path d="M20.6 24 8.8 15.6"/>
+              <path d="M35.4 24 47.2 15.6"/>
+              <path d="M28 35.4V47"/>
+            </g>
+            <circle cx="28" cy="27.6" r="7.2" fill="none" stroke="currentColor" stroke-width="2.2"/>
+          </svg>
+          <div>
+            <h3 class="plano__nome">Sob Medida</h3>
+            <p class="plano__descritor">Plano personalizado</p>
+          </div>
+          <p class="plano__precos">
+            <span class="plano__preco plano__preco--sem">Sem preço público</span>
+          </p>
+          <p class="plano__para">Não aprender a executar: contratar quem executa.</p>
+          <p class="plano__limite">Diagnóstico antes da proposta</p>
+          <a class="plano__link" href="planos.html#sob-medida">O que inclui</a>
+        </article>
+    </div>
+
+    <p class="secao__fecho"><a class="link-seta" href="planos.html">Ver o comparativo completo, item por item</a></p>
+  </div>
+</section>
+
+<section class="secao secao--papel secao--claro-fim" id="referencial" data-secao="O referencial" data-num="05">
+  <div class="wrap">
+    <div class="secao__cabeca">
+      <div>
+        <p class="secao__eyebrow"><span class="rotulo">O que sustenta a leitura</span></p>
+        <h2>O referencial</h2>
+      </div>
+      <p class="lead">Sete autores de gestão, lidos com os três movimentos. A trilha completa entra no site quando existir — construída a partir dos encontros reais, não desenhada antes de haver turma.</p>
+    </div>
+
+    <ul class="grade-autores" data-revela>
+      <li class="autor">
+        <p class="autor__nome">Peter Drucker</p>
+        <p class="autor__linha">A clínica como instituição, não como agenda.</p>
+      </li>
+      <li class="autor">
+        <p class="autor__nome">Theodore Levitt</p>
+        <p class="autor__linha">Definir o negócio pelo que o cliente busca.</p>
+      </li>
+      <li class="autor">
+        <p class="autor__nome">Michael Porter</p>
+        <p class="autor__linha">Estratégia como escolha do que não fazer.</p>
+      </li>
+      <li class="autor">
+        <p class="autor__nome">Clayton Christensen</p>
+        <p class="autor__linha">A tarefa que o cliente quer resolver.</p>
+      </li>
+      <li class="autor">
+        <p class="autor__nome">Tim Brown</p>
+        <p class="autor__linha">Prototipar antes de concluir.</p>
+      </li>
+      <li class="autor">
+        <p class="autor__nome">Daniel Goleman</p>
+        <p class="autor__linha">Competência relacional como variável de gestão.</p>
+      </li>
+      <li class="autor">
+        <p class="autor__nome">Clotaire Rapaille</p>
+        <p class="autor__linha">Código cultural — e o melhor objeto de crítica.</p>
+      </li>
+      <li class="autor autor--link">
+        <a href="referencial.html">O que cada autor exige de quem tem repertório clínico</a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="secao" id="conformidade" data-secao="Conformidade" data-num="06">
+  <div class="wrap">
+    <div class="destaque">
+      <svg class="marca-dagua" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2.2C18.2 6.4 20.8 12.4 12 21.8 3.2 12.4 5.8 6.4 12 2.2Z"/>
+          <path d="M12 4.4V20"/>
+          <path d="M12 8.2 15.9 12.1"/><path d="M12 8.2 8.1 12.1"/>
+          <path d="M12 13.1 15.3 16.4"/><path d="M12 13.1 8.7 16.4"/>
+        </g>
+        <g fill="currentColor">
+          <circle cx="15.9" cy="12.1" r=".7"/><circle cx="8.1" cy="12.1" r=".7"/>
+          <circle cx="15.3" cy="16.4" r=".7"/><circle cx="8.7" cy="16.4" r=".7"/>
+        </g>
+      </svg>
+
+      <p class="secao__eyebrow"><span class="rotulo">Conduta</span></p>
+      <h2>Conformidade antes de estratégia de conteúdo</h2>
+      <p class="lead">Todo material passa por checagem com o Código de Ética Profissional do Psicólogo e as resoluções aplicáveis à divulgação de serviços. Não ensinamos promessa de resultado, não usamos escassez artificial e não trabalhamos com conteúdo que exponha caso clínico.</p>
+      <p><a class="link-seta" href="conformidade.html">Ver a lista de verificação</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="secao" id="trabalhos" data-secao="Trabalhos" data-num="07">
+  <div class="wrap">
+    <div class="secao__cabeca">
+      <div>
+        <p class="secao__eyebrow"><span class="rotulo">O que já fizemos</span></p>
+        <h2>Trabalhos</h2>
+      </div>
+      <p class="lead">Os espaços ficam vazios até haver trabalho selecionado e autorização de uso por escrito. Sem exemplo genérico, sem mockup, sem imagem de banco.</p>
+    </div>
+
+    <div class="grade grade-3">
+      <div class="pendencia pendencia--vazio"><span>[pendência: selecionar 2 ou 3 trabalhos da Fase 1 e obter autorização de uso]</span></div>
+      <div class="pendencia pendencia--vazio"><span>[pendência: selecionar 2 ou 3 trabalhos da Fase 1 e obter autorização de uso]</span></div>
+      <div class="pendencia pendencia--vazio"><span>[pendência: selecionar 2 ou 3 trabalhos da Fase 1 e obter autorização de uso]</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="secao secao--deep" id="equipe" data-secao="Equipe" data-num="08">
+  <div class="wrap">
+    <div class="secao__cabeca">
+      <div>
+        <p class="secao__eyebrow"><span class="rotulo">Quem conduz cada frente</span></p>
+        <h2>Quatro frentes, quatro responsáveis</h2>
+      </div>
+      <p class="lead">A Fase 2 não é operação de uma pessoa. Cada frente tem um responsável, e cada um é nominalmente visível na comunicação.</p>
+    </div>
+
+    <div class="grade grade-4" data-revela>
+      <article class="cartao-pessoa">
+        <p class="cartao-pessoa__nome">Arthur</p>
+        <p class="cartao-pessoa__frente">Direção, grupos de estudo, plataforma, comercial</p>
+        <p class="pendencia pendencia--selo">[pendência: credencial, foto e link]</p>
+      </article>
+      <article class="cartao-pessoa">
+        <p class="cartao-pessoa__nome">Ângelo</p>
+        <p class="cartao-pessoa__frente">Operação e workshops de IA</p>
+        <p class="pendencia pendencia--selo">[pendência: credencial, foto e link]</p>
+      </article>
+      <article class="cartao-pessoa">
+        <p class="cartao-pessoa__nome">Victor</p>
+        <p class="cartao-pessoa__frente">Mentorias individuais</p>
+        <p class="pendencia pendencia--selo">[pendência: credencial, foto e link]</p>
+      </article>
+      <article class="cartao-pessoa">
+        <p class="cartao-pessoa__nome">Benjamin</p>
+        <p class="cartao-pessoa__frente">Edição audiovisual e posts</p>
+        <p class="pendencia pendencia--selo">[pendência: credencial, foto e link]</p>
+      </article>
+    </div>
+
+    <p class="secao__fecho"><a class="link-seta" href="sobre.html">Ver o escopo de cada frente e o ecossistema</a></p>
+  </div>
+</section>
+
+<section class="secao secao--entrada" id="entrada" data-secao="Entrada" data-num="09">
+  <svg class="ondas" viewBox="0 0 1100 420" aria-hidden="true" focusable="false">
+    <g fill="none" stroke="currentColor" stroke-width="1.2">
+      <path d="M110 420C110 205 289 30 510 30 731 30 910 205 910 420"/>
+      <path d="M190 420C190 249 333 110 510 110 687 110 830 249 830 420"/>
+      <path d="M270 420C270 293 376 190 510 190 644 190 750 293 750 420"/>
+      <path d="M350 420C350 337 420 270 510 270 600 270 670 337 670 420"/>
+    </g>
+    <circle cx="510" cy="420" r="5" fill="currentColor"/>
+  </svg>
+
+  <div class="wrap entrada">
+    <p class="secao__eyebrow"><span class="rotulo">Entrada</span></p>
+    <h2>Entre no grupo de estudo.</h2>
+    <p class="lead">Uma aula aberta gratuita por mês, e um encontro semanal de 1h para quem quiser continuar.</p>
+
+    <form class="form-entrada" data-form-entrada novalidate>
+      <label for="email-entrada">Seu e-mail</label>
+      <div class="form-entrada__linha">
+        <input type="email" id="email-entrada" name="email" autocomplete="email" required>
+        <button type="submit" class="botao" disabled>Entrar na lista</button>
+      </div>
+      <!-- Para ligar o formulário: preencher a constante FORM_ENDPOINT no topo
+           de assets/js/nav.js. Enquanto ela estiver vazia, o campo e o botão
+           ficam desabilitados e nada é enviado. -->
+      <p class="pendencia" data-form-pendencia>[pendência] A lista de e-mail ainda não está ligada — o cadastro entra em funcionamento quando o serviço for escolhido. Nada é enviado por enquanto.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ==========================================================================
+     RODAPÉ (5.11)
+     ========================================================================== -->
+<footer class="rodape">
+  <img class="rodape__raiz" src="assets/svg/raiz-dendrito.svg" alt="" width="1200" height="260">
+
+  <div class="wrap rodape__interno">
+    <div class="rodape__marca">
+      <a class="marca" href="index.html">
+        <svg class="marca__glifo" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+            <path d="M12 21.5V12.4"/><path d="M12 12.4 5.9 6.3"/><path d="M12 12.4 18.1 6.3"/>
+            <circle cx="18.1" cy="6.3" r="2.4"/>
+          </g>
+          <circle cx="5.9" cy="6.3" r="2.6" fill="currentColor"/>
+        </svg>
+        <span class="marca__nome">Zygia <span>Digital</span></span>
+      </a>
+      <p class="espacado rodape__assinatura">Fortaleça sua presença</p>
+    </div>
+
+    <nav class="rodape__nav" aria-label="Navegação do rodapé">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="manifesto.html">Manifesto</a></li>
+        <li><a href="planos.html">Planos</a></li>
+        <li><a href="referencial.html">Referencial</a></li>
+        <li><a href="conformidade.html">Conformidade</a></li>
+        <li><a href="trabalhos.html">Trabalhos</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><span class="em-construcao">Blog</span></li>
+        <li><span class="em-construcao">Área de membros</span></li>
+      </ul>
+    </nav>
+
+    <div class="rodape__institucional">
+      <p class="pendencia">[pendência: razão social e CNPJ]</p>
+      <p class="pendencia">[pendência: telefone — o número do material da Fase 1 tem oito dígitos e está errado; confirmar antes de publicar]</p>
+      <p class="pendencia">[pendência: quando houver fala como psicólogo, incluir a identificação profissional exigida pela norma]</p>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <p class="rodape__fim">Rascunho interno · v0 · 01.08.2026</p>
+  </div>
+</footer>
+
+<script src="assets/js/nav.js" defer></script>
+<script src="assets/js/branch.js" defer></script>
+</body>
+</html>

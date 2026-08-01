@@ -1,0 +1,12 @@
+# Documento interno: fica fora do repositório público de propósito.
+# Traz raciocínio de precificação, pendência de remuneração da equipe e o
+# telefone errado da Fase 1. A fonte de verdade continua sendo o documento de
+# diretrizes da Fase 2, que também não vive aqui.
+BRIEF_SITE_ZYGIA_FASE_2.md
+
+# Configuração local de ferramenta
+.claude/
+
+# Lixo de sistema
+.DS_Store
+Thumbs.db

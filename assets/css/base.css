@@ -1,0 +1,627 @@
+/* ==========================================================================
+   Zygia Digital — base.css
+   Elementos, tipografia, layout, cabeçalho, rodapé, galho.
+   ========================================================================== */
+
+/* ==========================================================================
+   Tipografia
+   ========================================================================== */
+
+h1, h2, h3, h4{
+  font-family: var(--ff-display);
+  font-weight: 600;
+  line-height: 1.14;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+h1{ font-size: var(--fs-display); }
+h2{ font-size: var(--fs-h2); }
+h3{ font-size: var(--fs-h3); font-weight: 500; line-height: 1.28; }
+h4{ font-size: 1.05rem; font-weight: 500; }
+
+p{ text-wrap: pretty; }
+p + p{ margin-top: 1.1em; }
+
+strong, b{ font-weight: 600; }
+em, i{ font-style: italic; }
+
+small, .txt-small{ font-size: var(--fs-small); line-height: 1.6; }
+
+.lead{
+  font-size: var(--fs-lead);
+  line-height: 1.55;
+  color: var(--txt-2);
+  max-width: 60ch;
+}
+
+.tese{
+  font-family: var(--ff-display);
+  font-weight: 500;
+  font-size: var(--fs-h3);
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+
+.mono{
+  font-family: var(--ff-mono);
+  font-size: var(--fs-small);
+  font-variant-ligatures: none;
+}
+
+.txt-2{ color: var(--txt-2); }
+.acento{ color: var(--acento-txt); }
+
+/* Assinatura tipográfica herdada: caixa-alta espaçada, restrita a assinatura
+   de marca — nunca em parágrafo. Em Poppins, não em monoespaçada: em mono a
+   assinatura lia como saída de terminal. */
+.espacado{
+  text-transform: uppercase;
+  letter-spacing: .28em;
+  font-family: var(--ff-display);
+  font-weight: 500;
+  font-size: var(--fs-label);
+}
+
+/* Medida de leitura para texto corrido longo */
+.medida{ max-width: var(--measure); }
+.medida-curta{ max-width: 54ch; }
+
+/* ==========================================================================
+   Layout
+   ========================================================================== */
+
+.wrap{
+  width: 100%;
+  max-width: var(--wrap);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* O galho vive na margem externa, não dentro do contêiner: o conteúdo fica
+   centralizado. Só quando a margem é curta demais para caber a calha é que o
+   conteúdo cede espaço à esquerda. */
+@media (min-width: 900px) and (max-width: 1319px){
+  .wrap{ padding-left: calc(var(--gutter) + var(--galho-w) + 26px); }
+}
+
+.secao{
+  padding-block: var(--secao-y);
+  scroll-margin-top: calc(var(--topo-h) + 1rem);
+  position: relative;
+}
+
+/* Seção que troca de superfície precisa trocar também as variáveis de
+   contexto, senão os componentes de dentro pintam o fundo errado. */
+.secao--papel{
+  background: var(--zg-paper);
+  color: var(--txt);
+}
+.secao--deep{
+  background: var(--zg-deep);
+  --bg: var(--zg-deep);
+  --surf: #0E3A4B;
+  --surf-alta: #12414F;
+}
+
+/* --------------------------------------------------------------------------
+   Cabeça de seção.
+   No desktop é uma faixa de duas colunas — rótulo e título à esquerda, texto
+   de abertura à direita — em vez de uma pilha de três blocos. Ler uma faixa é
+   mais rápido que descer uma pilha.
+   -------------------------------------------------------------------------- */
+.secao__cabeca{
+  margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
+  padding-top: clamp(1rem, 2vw, 1.5rem);
+  border-top: 1px solid var(--linha);
+  display: grid;
+  gap: .75rem clamp(1.5rem, 4vw, 3.5rem);
+}
+@media (min-width: 900px){
+  .secao__cabeca{ grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .secao__cabeca > .lead{ grid-column: 2; grid-row: 1 / span 2; align-self: end; }
+}
+.secao__cabeca > h2{ margin: 0; }
+.secao__cabeca > .lead{ margin: 0; max-width: 46ch; }
+
+/* Rótulo de seção com uma régua curta em Petróleo antes.
+   A numeração visível "01 —— RÓTULO" em monoespaçada saiu: era mais um sinal
+   de documentação técnica do que de orientação. O número continua no
+   aria-label dos nós do galho, onde ajuda quem navega por leitor de tela. */
+.secao__eyebrow{
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  margin-bottom: .6rem;
+}
+.secao__eyebrow::before{
+  content: "";
+  flex: none;
+  width: 20px;
+  height: 2px;
+  background: var(--zg-petrol);
+}
+.secao__eyebrow .rotulo{ margin: 0; }
+
+.grade{ display: grid; gap: clamp(1.25rem, 2.5vw, 2rem); }
+.grade-2{ grid-template-columns: 1fr; }
+.grade-3{ grid-template-columns: 1fr; }
+.grade-4{ grid-template-columns: 1fr; }
+
+@media (min-width: 560px){
+  .grade-4{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 720px){
+  .grade-2{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grade-3{ grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 960px){
+  .grade-4{ grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.empilha{ display: grid; gap: 1.5rem; }
+.empilha-sm{ display: grid; gap: .75rem; }
+
+.linha-topo{ border-top: 1px solid var(--linha); padding-top: 1.5rem; }
+
+/* Link de pular para o conteúdo — primeiro elemento focável da página. */
+.pular{
+  position: absolute;
+  left: .5rem;
+  top: .5rem;
+  z-index: 200;
+  transform: translateY(-200%);
+  background: var(--zg-sap);
+  color: var(--zg-night);
+  font-weight: 600;
+  font-size: var(--fs-small);
+  padding: .55rem .9rem;
+  border-radius: var(--radius);
+}
+.pular:focus{ transform: translateY(0); }
+
+/* ==========================================================================
+   Topo fixo: faixa de rascunho + cabeçalho + barra do galho no mobile
+   ========================================================================== */
+
+.topo{
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: var(--zg-night);
+}
+
+.cabecalho{
+  border-bottom: 1px solid var(--linha);
+  background: var(--zg-night);
+  color: var(--zg-paper);
+}
+
+.cabecalho__interno{
+  max-width: calc(var(--wrap) + 80px);
+  margin-inline: auto;
+  padding: .85rem var(--gutter);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+/* --- Marca --- */
+.marca{
+  display: inline-flex;
+  align-items: center;
+  gap: .7rem;
+  flex-shrink: 0;
+}
+.marca__glifo{ width: 26px; height: 26px; color: var(--zg-sap); flex: none; }
+.marca__nome{
+  font-family: var(--ff-display);
+  font-weight: 600;
+  font-size: 1.12rem;
+  letter-spacing: .02em;
+  line-height: 1;
+}
+.marca__nome span{ color: var(--zg-mist); font-weight: 500; }
+
+/* --- Navegação --- */
+.nav-principal ul{
+  display: flex;
+  align-items: center;
+  gap: clamp(.9rem, 2vw, 1.7rem);
+}
+.nav-principal a,
+.nav-principal .em-construcao{
+  font-size: var(--fs-small);
+  letter-spacing: .01em;
+  color: var(--zg-mist);
+  padding: .35rem 0;
+  border-bottom: 1px solid transparent;
+  display: inline-block;
+  transition: color .18s ease, border-color .18s ease;
+}
+.nav-principal a:hover{ color: var(--zg-paper); border-bottom-color: var(--zg-petrol); }
+.nav-principal a[aria-current="page"]{
+  color: var(--zg-paper);
+  border-bottom-color: var(--zg-sap);
+}
+/* Item de menu que ainda não tem página. Não é link, e não pode ser
+   apagado a ponto de virar ruído: a cor é Névoa rebaixada até o limite em
+   que ainda passa em AA sobre Noite (≈4,7:1). O rótulo se distingue por
+   moldura, não por outra cor — Petróleo em 0,62rem sobre Noite não passa. */
+.em-construcao{
+  color: rgba(201, 216, 218, .62);
+  cursor: default;
+  font-size: var(--fs-small);
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  padding-block: .2rem;
+}
+.em-construcao::after{
+  content: "em construção";
+  font-family: var(--ff-body);
+  font-size: .6875rem;
+  font-weight: 500;
+  letter-spacing: .02em;
+  padding: .1rem .35rem;
+  border: 1px solid rgba(201, 216, 218, .3);
+  border-radius: var(--radius);
+}
+
+/* --- Botão do menu mobile --- */
+.menu-botao{
+  display: none;
+  background: none;
+  border: 1px solid var(--linha-forte);
+  border-radius: var(--radius);
+  color: var(--zg-paper);
+  font-family: var(--ff-body);
+  font-size: var(--fs-small);
+  font-weight: 500;
+  padding: .45rem .8rem;
+  cursor: pointer;
+}
+.menu-botao:hover{ border-color: var(--zg-sap); }
+
+@media (max-width: 899px){
+  .menu-botao{ display: inline-block; }
+
+  /* Painel que ocupa a tela inteira abaixo do bloco fixo do topo. A marca e
+     o botão Menu continuam visíveis: o botão é o próprio fechamento, e o
+     painel não decapita o cabeçalho.
+     Fechado por padrão — inclusive antes de o JS rodar, o que evita o
+     painel piscar sobre a página no carregamento. */
+  html:not(.sem-js) .nav-principal{
+    position: fixed;
+    top: var(--topo-h);
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: var(--zg-night);
+    padding: 1.5rem var(--gutter) 3rem;
+    z-index: 80;
+    overflow-y: auto;
+    visibility: hidden;
+    opacity: 0;
+    /* Só a opacidade transita. Transicionar visibility atrasa o momento em
+       que o painel se torna focável, e o foco de abertura falha. */
+    transition: opacity .18s ease;
+  }
+  html:not(.sem-js) .nav-principal.aberto{ visibility: visible; opacity: 1; }
+
+  html:not(.sem-js) .nav-principal ul{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    border-top: 1px solid var(--linha);
+  }
+  html:not(.sem-js) .nav-principal li{
+    width: 100%;
+    border-bottom: 1px solid var(--linha);
+  }
+  html:not(.sem-js) .nav-principal a,
+  html:not(.sem-js) .nav-principal .em-construcao{
+    font-size: 1.1rem;
+    font-family: var(--ff-display);
+    font-weight: 500;
+    padding: 1rem 0;
+    width: 100%;
+    border-bottom: 0;
+  }
+  html:not(.sem-js) .nav-principal a[aria-current="page"]{
+    border-bottom: 0;
+    color: var(--zg-sap);
+  }
+
+  /* Enquanto o painel está aberto, o botão anuncia o estado também na cor. */
+  .menu-botao[aria-expanded="true"]{ border-color: var(--zg-sap); color: var(--zg-sap); }
+
+  /* Sem JavaScript não há painel nem botão: a navegação fica visível como
+     lista que dobra em duas linhas dentro do próprio cabeçalho. */
+  html.sem-js .menu-botao{ display: none; }
+  html.sem-js .cabecalho__interno{ flex-wrap: wrap; }
+  html.sem-js .nav-principal ul{ flex-wrap: wrap; gap: .3rem 1.1rem; }
+}
+
+/* ==========================================================================
+   Galho — elemento assinatura
+   Desktop: linha vertical fixa à esquerda, com nós clicáveis.
+   Mobile:  barra fina horizontal de progresso, mesmos nós como marcadores.
+   ========================================================================== */
+
+.galho{ --galho-progresso: 0; }
+
+/* --- versão vertical (desktop) --- */
+/* Colada na margem, a cerca de 40px do conteúdo: quando a janela é larga a
+   calha cabe fora do contêiner; quando aperta, ela encosta na borda e é o
+   contêiner que abre espaço (ver .wrap acima). */
+.galho__rail{
+  display: none;
+  position: fixed;
+  top: calc(var(--topo-h) + 1.25rem);
+  bottom: 1.25rem;
+  left: max(0.75rem, calc((100vw - var(--wrap)) / 2 - var(--galho-w) - 20px));
+  width: var(--galho-w);
+  z-index: 40;
+  pointer-events: none;   /* só os nós recebem clique */
+}
+.galho__svg{ width: 100%; height: 100%; overflow: visible; }
+
+/* O traço do galho. Existe um só, e ele começa com comprimento zero: não há
+   caminho-fantasma por baixo. Antes havia, em 10% de opacidade, e era ele que
+   fazia a trilha parecer pronta desde a primeira tela — em cima da faixa
+   clara, 10% de Petróleo já lê como linha cheia.
+   O JS suaviza o valor de --galho-progresso, então não há transição aqui:
+   quem interpola é o laço de animação. */
+.galho__traco{
+  fill: none;
+  stroke: var(--zg-petrol);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: calc(1 - var(--galho-progresso));
+  /* Sem vector-effect: non-scaling-stroke aqui, de propósito. Com ele o
+     Chrome calcula o tracejado em espaço de tela, e como este SVG usa
+     preserveAspectRatio="none" com o viewBox esticado em Y por ~0,715, o
+     traço avançava 1/0,715 ≈ 1,39× mais rápido que --galho-progresso: a
+     linha chegava ao fim da calha com cerca de 72% da página rolada, fora
+     de sincronia com os nós. Sem o vector-effect, tracejado e traçado ficam
+     no mesmo espaço e o fim do traço bate com a fração de rolagem.
+
+     A espessura não sofre: a calha tem exatamente a largura do viewBox
+     (40px para 40 unidades), então a escala em X é 1 e os trechos
+     quase verticais — que são quase todo o traçado — mantêm os 2,2px. */
+}
+
+.galho__nos{ position: absolute; inset: 0; }
+
+/* --------------------------------------------------------------------------
+   Nós que brotam.
+   Antes os nove nós existiam desde o primeiro pixel e só o ativo acendia —
+   e por isso não havia sensação de crescimento. Agora cada nó só existe
+   depois que a ponta do galho passa por ele: fica escondido (e fora da ordem
+   de tabulação) até lá, e brota com um leve overshoot.
+   -------------------------------------------------------------------------- */
+.no-galho{
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  margin: -11px 0 0 -11px;   /* centraliza no ponto do traço */
+  display: grid;
+  place-items: center;
+  pointer-events: auto;
+  border-radius: 50%;
+  cursor: pointer;
+  visibility: hidden;
+}
+.no-galho--brotou{ visibility: visible; }
+
+.no-galho::before{
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--zg-night);
+  border: 1.5px solid var(--zg-petrol);
+  opacity: 0;
+  transform: scale(.2);
+  transition:
+    opacity .3s ease,
+    transform .42s cubic-bezier(.34, 1.46, .64, 1),
+    background-color .25s ease,
+    border-color .25s ease;
+}
+.no-galho--brotou::before{ opacity: 1; transform: scale(1); }
+.no-galho:hover::before{ border-color: var(--zg-sap); }
+.no-galho[aria-current="true"]::before{
+  background: var(--zg-sap);
+  border-color: var(--zg-sap);
+}
+.no-galho--brotou[aria-current="true"]::before{ transform: scale(1.3); }
+
+/* Ponta viva do galho: o ponto que avança enquanto a página desce. É o que
+   torna o crescimento legível de imediato. */
+.galho__ponta{
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  margin: -2.5px 0 0 -2.5px;
+  border-radius: 50%;
+  background: var(--zg-sap);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity .3s ease;
+}
+.galho__ponta--visivel{ opacity: 1; }
+
+/* Rótulo do nó, revelado no hover/foco. Não é obrigatório para entender:
+   o aria-label já nomeia a seção. */
+.no-galho__nome{
+  position: absolute;
+  left: 26px;
+  white-space: nowrap;
+  font-family: var(--ff-body);
+  font-size: var(--fs-small);
+  letter-spacing: 0;
+  color: var(--zg-mist);
+  background: var(--zg-deep);
+  border: 1px solid var(--linha);
+  border-radius: var(--radius);
+  padding: .25rem .55rem;
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: opacity .18s ease, transform .18s ease;
+  pointer-events: none;
+}
+.no-galho__nome b{
+  font-weight: 400;
+  color: var(--zg-sap);
+  margin-right: .5rem;
+}
+:is(.tema-papel, .secao--papel) .no-galho__nome b{ color: var(--zg-sap-ink); }
+.no-galho:hover .no-galho__nome,
+.no-galho:focus-visible .no-galho__nome{ opacity: 1; transform: translateX(0); }
+
+/* --- versão barra (mobile) --- */
+.galho__barra{
+  position: relative;
+  height: 3px;
+  background: rgba(17, 107, 98, .35);
+}
+.galho__barra-trilha{
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: calc(var(--galho-progresso) * 100%);
+  background: var(--zg-petrol);
+}
+/* Ponta da barra, no mesmo espírito da ponta da calha vertical. */
+.galho__barra-trilha::after{
+  content: "";
+  position: absolute;
+  right: -2px;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  margin-top: -3px;
+  border-radius: 50%;
+  background: var(--zg-sap);
+}
+/* Recuado em 11px de cada lado — metade da largura do nó — para que o
+   primeiro e o último marcador caibam inteiros dentro da barra. */
+.galho__barra-nos{ position: absolute; inset: -9px 11px; }
+.galho__barra-nos .no-galho{
+  margin: 0 0 0 -11px;
+  top: 0;
+}
+.galho__barra-nos .no-galho__nome{ display: none; }
+
+@media (min-width: 900px){
+  .galho__rail{ display: block; }
+  .galho__barra{ display: none; }
+}
+
+/* Sem movimento: o galho aparece inteiro desenhado e estático. */
+@media (prefers-reduced-motion: reduce){
+  .galho__traco{ stroke-dashoffset: 0; }
+  .galho__barra-trilha{ width: 100%; }
+  .galho__barra-trilha::after{ display: none; }
+  .galho__ponta{ display: none; }
+  /* Todos os nós presentes e parados: continua servindo como navegação. */
+  .no-galho{ visibility: visible; }
+  .no-galho::before{ opacity: 1; transform: none; }
+}
+
+/* ==========================================================================
+   Rodapé — sistema de raízes
+   ========================================================================== */
+
+.rodape{
+  background: var(--zg-night);
+  color: var(--zg-mist);
+  position: relative;
+  margin-top: var(--secao-y);
+  border-top: 1px solid var(--linha);
+}
+
+.rodape__raiz{
+  /* display explícito: o 404.html traz um mínimo embutido que esconde este
+     grafismo quando os caminhos relativos não resolvem, e é aqui que o CSS
+     real o devolve. */
+  display: block;
+  width: 100%;
+  height: auto;
+  opacity: .85;
+  pointer-events: none;
+}
+
+/* Três colunas no desktop: marca, navegação, identificação institucional.
+   Antes a navegação e as pendências dividiam a mesma coluna estreita e
+   sobrava metade do rodapé vazia. */
+.rodape__interno{
+  padding-bottom: clamp(1.75rem, 4vw, 2.5rem);
+  display: grid;
+  gap: clamp(1.75rem, 4vw, 3rem);
+  align-items: start;
+}
+@media (min-width: 700px){
+  .rodape__interno{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1000px){
+  .rodape__interno{
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.15fr);
+  }
+}
+
+.rodape__marca{ display: grid; gap: .9rem; align-content: start; }
+.rodape__assinatura{ color: var(--zg-mist); }
+
+.rodape__nav ul{
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .35rem 1.25rem;
+  align-content: start;
+}
+.rodape__nav a{
+  font-size: var(--fs-small);
+  color: var(--zg-mist);
+  border-bottom: 1px solid transparent;
+  padding-block: .15rem;
+  display: inline-block;
+}
+.rodape__nav a:hover{ color: var(--zg-paper); border-bottom-color: var(--zg-petrol); }
+/* Os dois itens em construção ficam abaixo da lista, ocupando a largura toda,
+   para não se confundirem com links reais. */
+.rodape__nav li:has(.em-construcao){ grid-column: 1 / -1; }
+
+.rodape__institucional{ display: grid; gap: .5rem; font-size: var(--fs-small); }
+.rodape__institucional .pendencia{ font-size: .6875rem; }
+
+.rodape__fim{
+  border-top: 1px solid var(--linha);
+  margin-top: clamp(2rem, 4vw, 3rem);
+  padding-block: 1.25rem;
+  /* Único lugar do site que ainda usa a monoespaçada: é metadado de versão. */
+  font-family: var(--ff-mono);
+  font-size: var(--fs-label);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: rgba(201, 216, 218, .62);
+}
+
+/* ==========================================================================
+   Utilitários
+   ========================================================================== */
+
+.so-leitor{
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.centro-texto{ text-align: center; }
+.sem-quebra{ white-space: nowrap; }

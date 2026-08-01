@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Glifo Y da Zygia">
+  <title>Glifo Y da Zygia</title>
+  <!-- Bifurcação (ramo) e nó de rede (grafo) no mesmo desenho:
+       nó cheio numa ponta, círculo aberto na outra. -->
+  <g fill="none" stroke="#116B62" stroke-width="1.7" stroke-linecap="round">
+    <path d="M12 21.5V12.4"/>
+    <path d="M12 12.4 5.9 6.3"/>
+    <path d="M12 12.4 18.1 6.3"/>
+    <circle cx="18.1" cy="6.3" r="2.4"/>
+  </g>
+  <circle cx="5.9" cy="6.3" r="2.6" fill="#116B62"/>
+</svg>

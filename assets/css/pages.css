@@ -1,0 +1,426 @@
+/* ==========================================================================
+   Zygia Digital — pages.css
+   Ajustes por página e por seção. Nada que devesse ser componente.
+   ========================================================================== */
+
+/* ==========================================================================
+   Fechos de seção
+   ========================================================================== */
+
+.secao__fecho{ margin-top: clamp(2rem, 4vw, 3rem); }
+.secao__nota-fim{ margin-top: 1.5rem; }
+
+/* ==========================================================================
+   HOME · 01 hero
+   ========================================================================== */
+
+.secao--hero{
+  padding-top: clamp(2rem, 4vw, 3.25rem);
+  padding-bottom: 0;
+  overflow: hidden;
+}
+
+.hero{
+  display: grid;
+  gap: clamp(1.5rem, 4vw, 2.5rem);
+  align-items: center;
+}
+
+@media (min-width: 900px){
+  .hero{
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    min-height: min(62vh, 560px);
+  }
+}
+
+.hero__texto{ display: grid; gap: 1rem; align-content: center; }
+.hero__texto h1{ max-width: 24ch; }
+.hero__texto .lead{ max-width: 44ch; }
+.hero__tese{
+  color: var(--acento-txt);
+  max-width: 32ch;
+  border-left: 2px solid var(--zg-petrol);
+  padding-left: .9rem;
+}
+.hero__acao{ margin-top: .5rem; display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+.hero__acao-nota{
+  font-size: var(--fs-small);
+  color: var(--txt-2);
+}
+
+/* --------------------------------------------------------------------------
+   Faixa de frentes, logo abaixo do hero.
+   Existe para responder "o que é isto" antes de qualquer argumento: três
+   frentes, nomeadas, com uma linha cada. É o bloco que faltava para a página
+   ser entendida de relance.
+   -------------------------------------------------------------------------- */
+.frentes{
+  border-top: 1px solid var(--linha);
+  border-bottom: 1px solid var(--linha);
+  background: var(--zg-deep);
+}
+.frentes__grade{
+  display: grid;
+  gap: 1px;
+  background: var(--linha);
+}
+@media (min-width: 760px){
+  .frentes__grade{ grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.frente{
+  background: var(--zg-deep);
+  padding: clamp(1.1rem, 2.2vw, 1.6rem) clamp(1rem, 2vw, 1.5rem);
+  display: grid;
+  gap: .4rem;
+  align-content: start;
+}
+/* Sem numeração aqui de propósito: a página já numera as seções de 01 a 09
+   na cabeça de cada uma e nos nós do galho. Dois sistemas de numeração
+   começando em 01 na mesma tela confundem em vez de orientar. */
+.frente__regua{
+  display: block;
+  width: 26px;
+  height: 2px;
+  background: var(--zg-petrol);
+  margin-bottom: .25rem;
+}
+.frente__nome{
+  font-family: var(--ff-display);
+  font-weight: 500;
+  font-size: 1.08rem;
+  line-height: 1.2;
+  margin: 0;
+}
+.frente__linha{ font-size: var(--fs-small); color: var(--txt-2); margin: 0; }
+
+/* A faixa sangra até a borda da janela, mas o texto continua alinhado com o
+   resto da página: a primeira coluna não tem recuo à esquerda e a última não
+   tem à direita. */
+@media (min-width: 760px){
+  .frente:first-child{ padding-left: 0; }
+  .frente:last-child{ padding-right: 0; }
+}
+
+.hero__arvore{
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+.arvore{
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+}
+
+/* No mobile a árvore vai para o fundo inferior do hero, atrás do texto,
+   e o texto ganha um contêiner com fundo para manter o contraste. */
+@media (max-width: 899px){
+  .hero{ position: relative; }
+  .hero__arvore{
+    order: 2;
+    margin-inline: calc(var(--gutter) * -1);
+    margin-bottom: calc(var(--secao-y) * -0.35);
+    opacity: .75;
+  }
+  .arvore{ max-width: 340px; }
+}
+
+/* --------------------------------------------------------------------------
+   Cores da árvore-sinapse
+   -------------------------------------------------------------------------- */
+
+.arv-stop-baixo{ stop-color: var(--zg-leaf); }
+.arv-stop-alto{ stop-color: var(--zg-petrol); }
+
+.arv-tronco path{
+  fill: none;
+  stroke: var(--zg-leaf);
+  stroke-width: 7;
+  stroke-linecap: round;
+}
+/* Casca: traços curtos no vão entre as duas linhas do tronco. */
+.arv-casca path{
+  fill: none;
+  stroke: var(--zg-leaf);
+  stroke-width: 1.2;
+  stroke-linecap: round;
+  opacity: .55;
+}
+
+.arv-r1 path{
+  fill: none;
+  stroke: url(#arv-ramo);
+  stroke-width: 4.5;
+  stroke-linecap: round;
+}
+.arv-r2 path{
+  fill: none;
+  stroke: url(#arv-ramo);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: miter;
+}
+.arv-r3 path{
+  fill: none;
+  stroke: var(--zg-petrol);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: miter;
+}
+
+.arv-term circle{ fill: var(--zg-petrol); }
+.arv-term path{
+  fill: none;
+  stroke: var(--zg-petrol);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+.arv-term--seiva circle{ fill: var(--zg-sap); }
+.arv-term--seiva path{ stroke: var(--zg-sap); stroke-width: 1.7; }
+
+.arv-folhas{ color: var(--zg-leaf); opacity: .9; }
+
+/* --------------------------------------------------------------------------
+   Animação de carregamento: uma vez, orquestrada, total abaixo de 1,6s.
+   O tronco se desenha de baixo para cima, os ramos seguem em cascata, os
+   terminais em Seiva acendem por último. Depois, só dois nós pulsam.
+   -------------------------------------------------------------------------- */
+
+@keyframes zg-desenha{ to{ stroke-dashoffset: 0; } }
+@keyframes zg-acende{
+  from{ opacity: 0; transform: scale(.5); }
+  to{ opacity: 1; transform: none; }
+}
+@keyframes zg-pulso{
+  0%, 100%{ opacity: .6; }
+  50%{ opacity: 1; }
+}
+
+.arvore path[pathLength]{
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: zg-desenha var(--dur, .5s) ease-out var(--atraso, 0s) forwards;
+}
+
+.arv-tronco{ --atraso: .05s; --dur: .55s; }
+.arv-casca{  --atraso: .40s; --dur: .25s; }
+.arv-r1{     --atraso: .35s; --dur: .35s; }
+.arv-r2{     --atraso: .62s; --dur: .32s; }
+.arv-r3{     --atraso: .85s; --dur: .32s; }
+
+.arv-term > g,
+.arv-folhas{
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: zg-acende .24s ease-out var(--atraso, 0s) forwards;
+}
+.arv-folhas{ --atraso: .95s; }
+.arv-term > g{ --atraso: 1.06s; }
+.arv-term > g:nth-child(2){ --atraso: 1.10s; }
+.arv-term > g:nth-child(3){ --atraso: 1.14s; }
+.arv-term > g:nth-child(4){ --atraso: 1.18s; }
+.arv-term > g:nth-child(5){ --atraso: 1.12s; }
+.arv-term > g:nth-child(6){ --atraso: 1.08s; }
+.arv-term > g:nth-child(7){ --atraso: 1.16s; }
+
+.arv-term--seiva > g:nth-child(1){ --atraso: 1.24s; }
+.arv-term--seiva > g:nth-child(2){ --atraso: 1.31s; }
+.arv-term--seiva > g:nth-child(3){ --atraso: 1.38s; }
+
+/* Depois da entrada, apenas dois nós mantêm pulso lento. Nada mais se move. */
+.arv-pulso circle{ animation: zg-pulso 4s ease-in-out 2.2s infinite; }
+.arv-pulso--2 circle{ animation-delay: 3.6s; }
+
+@media (prefers-reduced-motion: reduce){
+  .arvore path[pathLength]{ stroke-dashoffset: 0; animation: none; }
+  .arv-term > g,
+  .arv-folhas{ opacity: 1; transform: none; animation: none; }
+  .arv-pulso circle{ animation: none; opacity: 1; }
+}
+
+/* ==========================================================================
+   HOME · faixa clara no meio da página
+   O site inteiro em Noite com acento em Verde Seiva lia como terminal. Uma
+   faixa em Papel no miolo — o método, os preços e o referencial — muda a
+   impressão de "console" para "escola", e é exatamente onde quem vem de fora
+   precisa se sentir à vontade. O brief pedia institucional em Noite; esta é a
+   exceção, e é deliberada.
+   ========================================================================== */
+
+/* As três seções claras são uma faixa só: respiro largo nas bordas de fora
+   da faixa e respiro médio entre elas, em vez de respiros largos somados.
+   A página fica em três atos — escuro no problema, claro na escola, escuro
+   na conduta e na entrada. */
+.secao--claro-topo{
+  padding-top: clamp(3rem, 6vw, 5rem);
+  padding-bottom: clamp(1.75rem, 3.5vw, 2.5rem);
+}
+.secao--claro-meio{
+  padding-top: clamp(1.75rem, 3.5vw, 2.5rem);
+  padding-bottom: clamp(1.75rem, 3.5vw, 2.5rem);
+}
+.secao--claro-fim{
+  padding-top: clamp(1.75rem, 3.5vw, 2.5rem);
+  padding-bottom: clamp(3rem, 6vw, 5rem);
+}
+
+/* ==========================================================================
+   HOME · 04 a escada
+   ========================================================================== */
+
+.escada{
+  display: grid;
+  gap: clamp(1rem, 2.5vw, 1.5rem);
+  margin-top: 1.75rem;
+  counter-reset: degrau;
+}
+
+/* ==========================================================================
+   HOME · 08 ecossistema
+   ========================================================================== */
+
+.ecossistema{
+  margin-top: clamp(2rem, 4vw, 3rem);
+  border-top: 1px solid var(--linha);
+  padding-top: clamp(1.5rem, 3vw, 2rem);
+  display: grid;
+  gap: 1.25rem;
+}
+.ecossistema__lista{ max-width: 60ch; }
+.ecossistema__fronteira{
+  max-width: var(--measure);
+  color: var(--txt-2);
+  border-left: 3px solid var(--zg-petrol);
+  padding-left: 1.1rem;
+}
+
+/* ==========================================================================
+   HOME · 09 entrada
+   ========================================================================== */
+
+.secao--entrada{
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid var(--linha);
+}
+.entrada{ position: relative; z-index: 1; display: grid; gap: 1rem; }
+.entrada h2{ max-width: 24ch; }
+
+/* ==========================================================================
+   Páginas de fundo Papel: manifesto, referencial, conformidade
+   ========================================================================== */
+
+.tema-papel .topo,
+.tema-papel .cabecalho,
+.tema-papel .rodape{
+  /* cabeçalho e rodapé permanecem institucionais mesmo em página de leitura */
+  background: var(--zg-night);
+  color: var(--zg-paper);
+}
+.tema-papel .cabecalho{ border-bottom-color: rgba(201, 216, 218, .18); }
+.tema-papel .rodape{ border-top-color: rgba(201, 216, 218, .18); color: var(--zg-mist); }
+.tema-papel .rodape .pendencia{ color: var(--zg-mist); }
+.tema-papel .rodape__fim{ border-top-color: rgba(201, 216, 218, .18); }
+.tema-papel .galho__traco{ stroke: var(--zg-petrol); }
+.tema-papel .no-galho::before{ background: var(--zg-paper); }
+.tema-papel .no-galho[aria-current="true"]::before{
+  background: var(--zg-sap-ink);
+  border-color: var(--zg-sap-ink);
+}
+.tema-papel .no-galho:hover::before{ border-color: var(--zg-sap-ink); }
+.tema-papel .no-galho__nome{
+  background: #fff;
+  color: var(--zg-slate);
+  border-color: var(--zg-rule);
+}
+
+/* Cabeçalho de página interna */
+.cabeca-pagina{
+  padding-top: clamp(2.5rem, 6vw, 4rem);
+  padding-bottom: clamp(1.5rem, 4vw, 2.5rem);
+}
+.cabeca-pagina h1{ max-width: 26ch; margin-top: .7rem; }
+.cabeca-pagina .lead{ margin-top: 1.2rem; }
+
+/* Texto corrido longo: medida de leitura e tipografia generosa.
+   Aqui a escala é maior que a institucional de propósito — a página é feita
+   para ser lida do começo ao fim, não varrida. */
+.leitura{ max-width: var(--measure); }
+.leitura h2{
+  font-size: clamp(1.5rem, 2.6vw, 2.05rem);
+  margin-top: clamp(2.25rem, 5vw, 3.25rem);
+}
+.leitura h3{
+  font-size: clamp(1.12rem, 1.6vw, 1.28rem);
+  margin-top: clamp(1.5rem, 3vw, 2rem);
+}
+.leitura h2 + p,
+.leitura h3 + p{ margin-top: .9rem; }
+.leitura p,
+.leitura li{ font-size: 1.0625rem; line-height: 1.72; }
+.leitura > .nota,
+.leitura > .citacao,
+.leitura > .destaque{ margin-top: 1.75rem; }
+.leitura ul,
+.leitura ol{ margin-top: 1.1rem; }
+
+/* Numeração dos pontos do manifesto */
+.ponto{
+  counter-increment: ponto;
+  border-top: 1px solid var(--linha);
+  padding-top: 1.5rem;
+  margin-top: 2rem;
+}
+.ponto::before{
+  content: "0" counter(ponto);
+  display: block;
+  font-family: var(--ff-display);
+  font-weight: 600;
+  font-size: var(--fs-label);
+  letter-spacing: .1em;
+  color: var(--rot);
+  margin-bottom: .5rem;
+}
+.pontos{ counter-reset: ponto; }
+
+/* ==========================================================================
+   planos.html
+   ========================================================================== */
+
+.bloco-tabela{ margin-top: clamp(1.5rem, 3vw, 2rem); }
+.bloco-tabela + .bloco-tabela{ margin-top: clamp(2.5rem, 5vw, 3.5rem); }
+
+.principios{ display: grid; gap: 1.25rem; margin-top: 1.5rem; }
+.perguntas{ display: grid; gap: 1.5rem; margin-top: 1.5rem; }
+
+/* ==========================================================================
+   trabalhos.html · 404.html
+   ========================================================================== */
+
+.pagina-404{
+  min-height: 60vh;
+  display: grid;
+  place-content: center;
+  gap: 1.25rem;
+  text-align: left;
+}
+.pagina-404 .glifo-grande{
+  width: 56px;
+  height: 56px;
+  color: var(--zg-sap);
+}
+
+/* ==========================================================================
+   Verificação de largura mínima
+   Em 360px nada pode transbordar. Estes são os suspeitos habituais.
+   ========================================================================== */
+
+@media (max-width: 420px){
+  .cartao-plano__precos{ gap: .4rem; }
+  .cartao-plano__preco{ font-size: .95rem; }
+  .faixa-rascunho__interno{ flex-direction: column; align-items: flex-start; gap: .4rem; }
+  .marca__nome{ font-size: 1rem; }
+  .rodape__nav ul{ grid-template-columns: 1fr 1fr; }
+}

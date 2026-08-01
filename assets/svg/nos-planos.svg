@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" width="56" height="56">
+  <!-- ======================================================================
+       Sprite dos quatro nós da escada de planos (brief 3.7).
+       O desenho do nó codifica o degrau, não a posição.
+
+       Fonte de verdade deste desenho. Nas páginas os nós são embutidos
+       inline (referência externa via <use href> não é confiável nos
+       navegadores), e devem ser mantidos idênticos a este arquivo.
+       Cor por currentColor; a classe .seiva marca o único traço em Seiva.
+       ====================================================================== -->
+  <defs>
+    <!-- Raiz: ponto cheio pequeno, três radículas finas descendo -->
+    <symbol id="no-raiz" viewBox="0 0 56 56">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+        <path d="M28 22C25.6 28 23.8 33 22.4 40"/>
+        <path d="M28 22C28.2 29 28.2 34.6 28 42"/>
+        <path d="M28 22C30.6 27.6 32.6 32.4 34.4 38.4"/>
+      </g>
+      <circle cx="28" cy="19.6" r="4.1" fill="currentColor"/>
+    </symbol>
+
+    <!-- Tronco: ponto cheio médio, dois ramos curtos laterais -->
+    <symbol id="no-tronco" viewBox="0 0 56 56">
+      <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+        <path d="M22.6 28C18.4 27.4 15 24.6 11.6 19.8"/>
+        <path d="M33.4 28C37.6 27.4 41 24.6 44.4 19.8"/>
+        <path d="M28 33.6V44"/>
+      </g>
+      <circle cx="28" cy="28" r="5.9" fill="currentColor"/>
+    </symbol>
+
+    <!-- Copa: nó com dendrito irradiando em cinco direções, terminais pequenos -->
+    <symbol id="no-copa" viewBox="0 0 56 56">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <path d="M28 30C24 26.6 20 24 14.4 21.6"/>
+        <path d="M28 30C25.6 24.6 23.8 20.4 21.6 14.2"/>
+        <path d="M28 30C28.2 23.6 28.2 18 28 11.4"/>
+        <path d="M28 30C30.6 24.6 32.6 20.6 35.2 15"/>
+        <path d="M28 30C32.2 27 36 24.6 41.6 22.4"/>
+        <path d="M28 34V44"/>
+      </g>
+      <g fill="currentColor">
+        <circle cx="13.4" cy="21.2" r="2.3"/>
+        <circle cx="21.2" cy="13.2" r="2.3"/>
+        <circle cx="28" cy="10.4" r="2.3" class="seiva"/>
+        <circle cx="35.6" cy="14" r="2.3"/>
+        <circle cx="42.6" cy="22" r="2.3"/>
+        <circle cx="28" cy="30" r="4.7"/>
+      </g>
+    </symbol>
+
+    <!-- Sob Medida: círculo aberto, traços pontilhados saindo -->
+    <symbol id="no-sob-medida" viewBox="0 0 56 56">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+         stroke-dasharray="2.4 3.6">
+        <path d="M28 20V6.4"/>
+        <path d="M20.6 24 8.8 15.6"/>
+        <path d="M35.4 24 47.2 15.6"/>
+        <path d="M28 35.4V47"/>
+      </g>
+      <circle cx="28" cy="27.6" r="7.2" fill="none" stroke="currentColor" stroke-width="2.2"/>
+    </symbol>
+  </defs>
+
+  <!-- Pré-visualização do sprite quando o arquivo é aberto sozinho -->
+  <g color="#116B62">
+    <use href="#no-raiz" x="0" y="0" width="56" height="56"/>
+  </g>
+</svg>
